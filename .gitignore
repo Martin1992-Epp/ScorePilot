@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+._*
+*.pdf
+*.png
+*.otf
+*.ttf
+*.mscz
+*.musicxml
+*.log
+.env
+.env.*
