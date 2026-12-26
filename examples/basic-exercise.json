@@ -1,0 +1,40 @@
+{
+  "title": "Synthetic basic exercise",
+  "time_signature": {
+    "beats": 4,
+    "beat_type": 4
+  },
+  "measures": [
+    {
+      "number": 1,
+      "voices": [
+        [
+          {
+            "type": "note",
+            "duration": "quarter",
+            "pitch": {
+              "step": "C",
+              "octave": 4
+            }
+          },
+          {
+            "type": "rest",
+            "duration": "quarter"
+          },
+          {
+            "type": "note",
+            "duration": "quarter",
+            "pitch": {
+              "step": "E",
+              "octave": 4
+            }
+          },
+          {
+            "type": "rest",
+            "duration": "quarter"
+          }
+        ]
+      ]
+    }
+  ]
+}
